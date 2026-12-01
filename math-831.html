@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Math 831 at the University of Kansas: a course in commutative algebra and  mathematical exploration.">
+  <title>Math 831 | University of Kansas</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202b3b;
+      --muted: #5f6b78;
+      --blue: #173f68;
+      --teal: #31766e;
+      --paper: #fbfaf6;
+      --line: #e6e4dc;
+      --soft: #f1f4f1;
+      --link: #176b68;
+      --max: 850px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.72 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--blue); }
+    a:focus-visible { outline: 3px solid #8bbab2; outline-offset: 3px; border-radius: 3px; }
+    .site-header {
+      background: var(--blue);
+      color: #fff;
+      padding: 54px 24px 48px;
+      border-bottom: 5px solid #7eaaa1;
+    }
+    .header-inner, main, footer { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #c7ddd8;
+      font: 700 12px/1.3 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font: 500 clamp(42px, 7vw, 64px)/1.05 Georgia, "Times New Roman", serif;
+      letter-spacing: -.035em;
+    }
+    .subtitle {
+      margin: 12px 0 0;
+      color: #e5eeeb;
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .tagline {
+      max-width: 590px;
+      margin: 22px 0 0;
+      color: #fff;
+      font: 19px/1.5 Georgia, "Times New Roman", serif;
+    }
+    .page-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 26px;
+      font: 13px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .page-nav a { color: #e5eeeb; text-decoration: none; border-bottom: 1px solid #71958f; padding-bottom: 3px; }
+    .page-nav a:hover { color: #fff; border-color: #fff; }
+    main { padding: 38px 0 60px; }
+    section { padding: 26px 0 30px; border-bottom: 1px solid var(--line); }
+    section:first-child { padding-top: 0; }
+    h2 {
+      margin: 0 0 14px;
+      color: var(--blue);
+      font: 600 27px/1.25 Georgia, "Times New Roman", serif;
+      letter-spacing: -.02em;
+    }
+    h3 {
+      margin: 23px 0 7px;
+      color: var(--ink);
+      font: 600 19px/1.35 Georgia, "Times New Roman", serif;
+    }
+    p { margin: 0 0 15px; }
+    p:last-child { margin-bottom: 0; }
+    .note {
+      margin: 20px 0;
+      padding: 15px 19px;
+      background: var(--soft);
+      border-left: 3px solid var(--teal);
+      color: #35434d;
+    }
+    .note p { margin: 0; }
+    .approach { margin: 18px 0 0; padding-left: 1.35em; }
+    .approach li { padding-left: 5px; margin: 0 0 17px; }
+    .approach li:last-child { margin-bottom: 0; }
+    .approach strong { color: var(--blue); }
+    .resources { margin: 13px 0 0; padding-left: 1.25em; }
+    .resources li { margin: 0 0 9px; }
+    .small { color: var(--muted); font-size: 14px; line-height: 1.6; }
+    footer {
+      padding: 22px 0 34px;
+      color: var(--muted);
+      font: 13px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .site-header { padding: 40px 0 34px; }
+      .header-inner, main, footer { width: min(var(--max), calc(100% - 36px)); }
+      main { padding-top: 26px; }
+      section { padding: 22px 0 25px; }
+      h2 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">The University of Kansas · Department of Mathematics</p>
+      <h1>Math 831</h1>
+      <p class="subtitle">Commutative Algebra II</p>
+	  
+      <nav class="page-nav" aria-label="Page navigation">
+        <a href="#overview">Overview</a>
+        <a href="#landscape">New landscape</a>
+        <a href="#approach">Our approach</a>
+        <a href="#resources">Further reading</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview">
+      <h2>Course overview</h2>
+      <p>
+        Math 831 introduces many foundational concepts of <a href="https://en.wikipedia.org/wiki/Commutative_algebra" target="_blank" rel="noopener noreferrer">commutative algebra</a> as  described in  <a href="https://catalog.ku.edu/liberal-arts-sciences/math/" target="_blank" rel="noopener noreferrer">KU Academic Catalog</a>. However, the ways the materials are taught will be significantly different to previous years, to better serve the students in the rapidly and profoundly changing landscape of mathematics and society. 
+        
+      </p>
+      <p>
+        New AI systems are making it increasingly inexpensive to produce proofs of technically demanding statements.
+        At the same time, the ability to understand, simplify, connect, and communicate complicated arguments—often drawing on several areas of mathematics—is becoming even more important.
+        This course is designed to help students develop those abilities while learning the core ideas of commutative algebra.
+      </p>
+    </section>
+
+    <section id="landscape">
+      <h2>Commutative algebra in a changing landscape</h2>
+      <p>
+        Recent developments offer striking examples of the breadth of modern mathematical research.
+        The recent proposed  proof  of the <a href="https://en.wikipedia.org/wiki/Riemann_hypothesis" target="_blank" rel="noopener noreferrer">Riemann hypothesis</a> draws from 16 subfields, with hundred of thousands Lean statements in commutative algebra alone.  See the accompanied  <a href="https://nasqret.github.io/riemann-proof-atlas/" target="_blank" rel="noopener noreferrer">interactive atlas of its mathematical structure</a>.
+        
+      </p>
+      <p>
+        Another example comes from algebraic complexity theory. An
+        <a href="https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf" target="_blank" rel="noopener noreferrer">OpenAI preprint on the separation of VP and VNP</a>
+        illustrates the creative use of ideas such as algebraic extensions, curve parametrization, Noether normalization, and Jacobian and residue maps, see Sections 3--6.
+     
+      </p>
+      <div class="note">
+        <p>
+          The central question for us is not simply whether a proof can be produced, but how we understand its ideas, recognize the tools it uses, see where else those tools apply, and discover what questions remain.
+        </p>
+      </div>
+    </section>
+
+    <section id="approach">
+      <h2>How we will work</h2>
+      <ol class="approach">
+        <li>
+          <strong>Emphasize motivations, key ideas, and the big picture.</strong>
+          We will spend less time reproducing long technical proofs and more time understanding why concepts matter, how techniques work, and how widely they are used.
+          We will study plenty of examples and highlight surprising applications and connections with other areas of mathematics.
+        </li>
+        <li>
+          <strong>Learn by exploring and developing mathematics.</strong>
+          Students will be guided to investigate selected parts of the theory and develop questions of their own.
+          A project might begin with a simple idea—such as short exact sequences, associated primes, or ideal membership—and lead to new results, conjectures, or open questions.
+          Such questions should be easy to understand and still be challenging for both humans and AI systems. For some examples, see
+	  <a href="https://mathoverflow.net/questions/511761/product-vs-sum-in-mathbb-cx-y-z" target="_blank" rel="noopener noreferrer">here</a> and
+	  <a href="https://mathoverflow.net/questions/511150/biggest-gaps-in-sumsets" target="_blank" rel="noopener noreferrer">here</a>.
+        </li>
+        <li>
+          <strong>Make collaboration and communication central.</strong>
+          We will place greater emphasis on teamwork, potentially even including collaborations with students or researchers at other institutions.
+          Oral and written presentations will give students opportunities to tell coherent, attractive mathematical stories rather than relying on traditional homework alone.
+        </li>
+      </ol>
+    </section>
+
+    <section id="research">
+      <h2>Exploration, research, and new tools</h2>
+      <p>
+        I have used similar approaches with students in the past, and some of these projects have led to joint research papers.
+        New tools—including AI, <a href="https://macaulay2.com/" target="_blank" rel="noopener noreferrer">Macaulay2</a>,
+        and large-scale data analysis—give us new ways to test examples, identify patterns, and explore questions.
+        These tools can make the course even more productive, collaborative, and fun.
+      </p>
+    </section>
+
+    <section id="resources">
+      <h2>Broader picture and further reading</h2>
+      <p>
+        These plans align with broader conversations about graduate mathematics education in the age of AI.
+        In particular, see the report from the
+        <a href="https://cmsa.fas.harvard.edu/aimathphd_summit/" target="_blank" rel="noopener noreferrer">Summit on PhD Math Education in the Age of AI</a>,
+        held at Harvard in September 2026.
+      </p>
+      <ul class="resources">
+         <li><a href="https://hailongdao.github.io" target="_blank" rel="noopener noreferrer">Webpage of Hailong Dao</a></li>
+	
+        <li><a href="https://mathematics.ku.edu/math-course-descriptions" target="_blank" rel="noopener noreferrer">KU Department of Mathematics: Course Descriptions</a></li>
+        <li><a href="https://catalog.ku.edu/liberal-arts-sciences/math/" target="_blank" rel="noopener noreferrer">KU Academic Catalog: Department of Mathematics</a></li>
+        <li><a href="https://cmsa.fas.harvard.edu/aimathphd_summit/" target="_blank" rel="noopener noreferrer">Summit report: PhD Math Education in the Age of AI</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Math 831 · Department of Mathematics · The University of Kansas
+  </footer>
+</body>
+</html>
